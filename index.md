@@ -1,6 +1,6 @@
 # Política de privacidad — ESOS Notas
 
-*Versión de la app: 2.0.0 · Vigente desde: 18 de diciembre de 2026*
+*Versión de la app: 2.0.0 · Vigente desde: 19 de diciembre de 2026*
 
 **Responsable:** Development With Love · **País:** Argentina · **Contacto:** developmentwithlove@gmail.com
 
@@ -23,7 +23,7 @@
 
 ## 3. Dónde se guardan y cómo se protegen
 
-- Todo se guarda en el almacenamiento interno de la app, en tu teléfono.
+- Todo se guarda en el almacenamiento interno de la app, en tu teléfono. Las copias de seguridad automáticas de Android están desactivadas para esta app.
 - Los **archivos y el registro de auditoría se cifran** con una clave protegida por tu PIN o patrón.
 - La foto de perfil, los contactos de ayuda, los números rápidos y las preferencias quedan protegidos por el sistema operativo, sin cifrado adicional de la app.
 - Las capturas hechas **sin PIN** (emergencia) se guardan cifradas con una clave del dispositivo y pasan a tu cuenta cuando entras.
@@ -35,9 +35,10 @@
 - **Ubicación (solo en uso):** para tu ubicación en pedidos de ayuda y en la auditoría.
 - **Cámara:** para fotos, videos y la linterna.
 - **Micrófono:** para grabar audio y video.
-- **Fotos y archivos:** para elegir imágenes, videos y audios que quieras guardar.
 - **Huella o rostro:** para entrar sin escribir el PIN, si lo activas.
+- **Vibración, ajustes de audio y servicio en primer plano de reproducción:** para la alerta de ayuda (vibración y sonido).
 - **Internet:** para la hora certificada y los envíos que tú inicies.
+- **Fotos y archivos:** la app usa los selectores del sistema para que elijas lo que quieras guardar, sin acceso general a tu almacenamiento.
 
 Puedes retirar cualquier permiso en los ajustes del sistema; las funciones que lo necesitan dejarán de estar disponibles.
 
