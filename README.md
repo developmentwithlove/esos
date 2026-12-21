@@ -2,7 +2,7 @@
 
 Repositorio público de **ESOS Notas**, de Development With Love.
 
-- **Política de privacidad:** https://developmentwithlove.github.io/esos-privacidad/
+- **Política de privacidad:** https://developmentwithlove.github.io/esos/
 - **Descargas (APK):** pestaña [Releases](../../releases) de este repositorio.
 
 ## Cómo verificar el APK
