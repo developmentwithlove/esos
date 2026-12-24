@@ -10,7 +10,7 @@ Repositorio público de **ESOS Notas**, de Development With Love.
 Cada versión indica su huella SHA-256 en las notas. En Windows (PowerShell):
 
 ```
-Get-FileHash .\esos-notas-2.0.0.apk -Algorithm SHA256
+Get-FileHash .\esos-notas-2.1.0.apk -Algorithm SHA256
 ```
 
 Si el resultado no coincide con la huella de las notas, no lo instales.
